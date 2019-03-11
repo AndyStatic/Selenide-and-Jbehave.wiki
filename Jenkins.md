@@ -10,3 +10,21 @@ Setup:
 
 If you want to start jenkins with different port: java -jar E:\libs\jenkins.war httpPort=8082
 
+System configuration:
+1) http://localhost:8080/configure
+2) Extended E-mail Notification:
+a) SMTP server - smtp.gmail.com
+b) Default user E-mail suffix - @gmail.com
+c) Advanced
+d) Use SMTP Authentication - true
+e) add login/password
+f) Use SSL - true
+g) SMTP port - 465
+3) E-mail Notification - repeat steps a-g
+
+New Item:
+1) Enter an item name - ProjectTest
+2) Freestyle project
+3) OK
+4)   
+
