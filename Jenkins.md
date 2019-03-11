@@ -26,5 +26,8 @@ New Item:
 1) Enter an item name - ProjectTest
 2) Freestyle project
 3) OK
-4)   
-
+4) Build - Invoke top-level Maven targets
+a) Goals - clean verify
+b) POM - C:\Users\Andrejs K\IdeaProjects\jbehave\pom.xml
+c) Properties - webdriver.chrome.driver=E:\\libs\\chromedriver.exe AND serenity.outputDirectory=E:\\libs
+4) Apply - Build
