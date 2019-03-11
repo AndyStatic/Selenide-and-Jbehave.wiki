@@ -35,3 +35,14 @@ c) Properties - webdriver.chrome.driver=E:\\libs\\chromedriver.exe AND serenity.
 Build Triggers:
 1) Build periodically
 2) H 12 * * * (every day at 12)
+
+From Git:
+1) Enter an item name - ProjectTest
+2) Freestyle project
+3) OK
+4) Source Code Management - Git
+5) Repository URL - https://github.com/AndyStatic/Selenide-and-Jbehave.git
+6) Add Credentials - Username with password
+7) Build:
+a) Execute Windows batch command
+b) mvn clean verify -D webdriver.chrome.driver=E:\\libs\\chromedriver.exe
