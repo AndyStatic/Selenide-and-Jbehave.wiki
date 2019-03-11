@@ -31,3 +31,7 @@ a) Goals - clean verify
 b) POM - C:\Users\Andrejs K\IdeaProjects\jbehave\pom.xml
 c) Properties - webdriver.chrome.driver=E:\\libs\\chromedriver.exe AND serenity.outputDirectory=E:\\libs\\results
 4) Apply - Build
+
+Build Triggers:
+1) Build periodically
+2) H 12 * * * (every day at 12)
