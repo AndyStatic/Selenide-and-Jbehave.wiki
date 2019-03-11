@@ -29,5 +29,5 @@ New Item:
 4) Build - Invoke top-level Maven targets
 a) Goals - clean verify
 b) POM - C:\Users\Andrejs K\IdeaProjects\jbehave\pom.xml
-c) Properties - webdriver.chrome.driver=E:\\libs\\chromedriver.exe AND serenity.outputDirectory=E:\\libs
+c) Properties - webdriver.chrome.driver=E:\\libs\\chromedriver.exe AND serenity.outputDirectory=E:\\libs\\results
 4) Apply - Build
